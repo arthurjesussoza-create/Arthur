@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Restricted exclusively to staged APKs chosen by the user for official Android installation -->
+    <cache-path
+        name="apk_install"
+        path="apk_install/" />
+</paths>

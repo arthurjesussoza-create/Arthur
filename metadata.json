@@ -1,0 +1,6 @@
+{
+  "name": "RAT Android OS",
+  "description": "Sistema operacional futurista em tema escuro e azul neon com relógio holográfico, clima real, navegador, arquivos, música, calculadora, painel do dispositivo e assistente RAT AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">RAT Android OS</string>
+    <string name="os_subtitle">SISTEMA NEURAL v2.6</string>
+    <string name="search_placeholder">Buscar apps, arquivos, cálculos ou web…</string>
+    <string name="ai_firebase_notice">Modo demonstração local: o Assistente Gemini real requer Firebase AI Logic ativado neste projeto. As respostas abaixo são exemplos pré-definidos.</string>
+    <string name="weather_unavailable">Clima indisponível</string>
+    <string name="weather_permission_cta">Permitir GPS</string>
+    <string name="weather_city_cta">Buscar cidade</string>
+    <string name="device_concept_label">PERFIL CONCEITUAL</string>
+    <string name="device_real_label">HARDWARE REAL (ANDROID)</string>
+    <string name="back_home">Voltar ao início</string>
+    <string name="notifications_title">Central de Notificações</string>
+    <string name="clear_all">Limpar tudo</string>
+</resources>
